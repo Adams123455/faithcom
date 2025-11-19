@@ -1,0 +1,258 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    background: linear-gradient(90deg, #2ecc71, #3498db)
+}
+
+
+header{
+    background: linear-gradient(90deg, #2ecc71, #3498db);
+    color: #fff;
+    padding: 15px 40px;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #2ecc71, #3498db);
+  backdrop-filter: blur(5px);
+  z-index: 100;
+}
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+
+.container.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    color: #f39c12;
+}
+
+.login-btn {
+  background-color: #f39c12;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+
+.Welcomepage {
+    width: 100%;
+    height: 80vh;
+    background-color:  linear-gradient(90deg, #2ecc71, #3498db);
+    background-image: url(image/Download\ free\ image\ of\ Tropical\ landscape\ outdoors\ tropics\ about\ iphone\ wallpaper\ beach\,\ green\ wallpaper\,\ wallpaper\,\ iphone\ wallpaper\ summer\,\ and\ mobile\ wallpaper\ 13600087.jpeg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    flex-direction: column;
+    margin-top: 70px; 
+}
+
+.Welcomepage h1 {
+    font-size: 6rem;
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    padding: 0.5rem;
+    font-weight: bolder;
+
+}
+
+.Welcomepage p {
+    font-size: 2rem;
+    color: white;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    margin-top: 1rem;
+    font-weight: bolder;
+    margin-bottom: 0.2rem;
+}   
+
+
+section{
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+    background-color:  linear-gradient(90deg, #2ecc71, #3498db);
+}
+
+.aboutus{
+    width: 100%;
+    margin-top: 2rem;
+    padding: 2rem;
+    border-radius: 5px;
+}
+
+.aboutus h2{
+    color:aquamarine;
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.aboutus p{
+    font-size: 1.2rem;
+    color:#222 ;
+    text-align: center;
+    line-height: 1.8;
+}
+
+
+.MissionVission{
+    display: flex;
+    margin-top: 2rem;
+    gap: 2rem;
+}
+
+.box1{
+    background-color:  #3498db;
+    padding: 1.4rem;
+    color: #222;
+    border-radius: 20px;
+    flex: 1;
+}
+
+.box1 h3{
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color: beige;
+    margin-bottom: 0.5rem;
+}
+
+.box1:hover{
+    background-color: #3498db;
+    color: white;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.box1 p{
+    font-size: 1rem;
+    text-align: center;
+    font-weight: bolder;
+    margin-top: 0.5rem;
+}
+
+
+.servCont{
+    margin-top: 2rem;
+    max-width: 300px;
+}
+
+.serText{
+    font-size: 2rem;
+    color: #222;
+    font-weight: bolder;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.lists{
+    list-style: none;
+    text-align: center;
+    color: #222;
+    font-weight: bolder;
+    font-size: 1.2rem;
+}
+
+
+h2{
+    margin-bottom: 1rem;
+    color: aquamarine;
+    text-align: center;
+    font-weight: bolder;
+}
+
+p{
+    margin-bottom: 1rem;
+    text-align: center;
+    color: #222;
+    font-weight: bolder;
+    font-size: 1rem;
+    margin-top: 2rem
+}
+
+
+
+
+
+.footer {
+    background-color:#222;
+    color: #ccc;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: #f39c12;
+    text-decoration: none;
+}
+
